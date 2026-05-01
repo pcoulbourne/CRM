@@ -82,15 +82,22 @@
                     @if ($logo = core()->getConfigData('general.general.admin_logo.logo_image'))
                         <img
                             src="{{ Storage::url($logo) }}"
+<<<<<<< fix/issue-2507-update-all-logos
+=======
                             alt="{{ config('app.name') }}"
+>>>>>>> 2.2
                             width="24"
                             height="24"
                         />
                     @else
                         <img
+<<<<<<< fix/issue-2507-update-all-logos
+                            src="{{ url('cache/logo.png') }}"
+=======
                             src="{{ request()->cookie('dark_mode') ? vite()->asset('images/dark-logo.svg') : vite()->asset('images/logo.svg') }}"
                             id="logo-image"
                             alt="{{ config('app.name') }}"
+>>>>>>> 2.2
                             width="24"
                             height="24"
                         />

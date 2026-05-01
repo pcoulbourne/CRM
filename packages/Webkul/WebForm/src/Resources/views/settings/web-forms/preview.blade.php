@@ -23,6 +23,7 @@
             >
                 <div class="flex flex-col items-center gap-5">
                     <!-- Logo -->
+
                     @if ($logo = core()->getConfigData('general.general.admin_logo.logo_image'))
                         <img
                             class="w-max"
