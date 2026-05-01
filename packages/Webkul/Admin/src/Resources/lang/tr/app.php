@@ -1803,6 +1803,8 @@ return [
                     'source' => 'Kaynak',
                     'title' => 'Başlık',
                     'tags' => 'Etiketler',
+                    'sales-owner' => 'Satış sorumlusu',
+                    'type' => 'Tür',
                     'expected-close-date' => 'Beklenen Kapanış Tarihi',
                     'created-at' => 'Oluşturulma Tarihi',
                 ],
